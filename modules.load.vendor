@@ -1,3 +1,4 @@
+rss_monitor.ko
 mi_mem_engine.ko
 scene_swappiness.ko
 nxp_i2c.ko
@@ -252,3 +253,6 @@ mi_exception_log.ko
 mi_mempool.ko
 mi_mem_epoll.ko
 lb.ko
+fault_report.ko
+os_cpu_perf_actuator.ko
+cpq.ko

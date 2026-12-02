@@ -210,11 +210,13 @@ if [ -f ./modules/vendor_dlkm/modules.load ]; then
 fi
 
 if [ -f images/dtbs/01_dtbdump_MT6899.dtb ]; then
+    mv ./images/dtbs/01_dtbdump_MT6899.dtb ./images/dtbs/mt6899.dtb
     rm -rfv ./images/dtbs/01_dtbdump_MT6899.dtb
 fi
 
 # We have yuki kernel now
-git checkout images/dtbs/mt6899.dtb images/Image.lz4
+#git checkout images/dtbs/mt6899.dtb images/Image.lz4
+git checkout images/Image.lz4
 
 # etc.
 

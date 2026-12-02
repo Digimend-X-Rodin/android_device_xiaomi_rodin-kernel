@@ -238,3 +238,4 @@ perf_helper.ko
 debug_ext.ko
 kshrink_slabd.ko
 xiaomi_wifi_gpio.ko
+dynamic_readahead.ko
