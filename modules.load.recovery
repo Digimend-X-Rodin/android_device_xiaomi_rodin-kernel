@@ -238,3 +238,7 @@ perf_helper.ko
 debug_ext.ko
 kshrink_slabd.ko
 xiaomi_wifi_gpio.ko
+scp_recovery_stub.ko
+xiaomi_touch_rodin.ko
+goodix_core_rodin.ko
+focaltech_touch_rodin.ko
